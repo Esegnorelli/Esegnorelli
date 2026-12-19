@@ -22,8 +22,8 @@ Nas horas vagas, mexo no meu desktop Linux com [Omarchy](https://omarchy.org): f
 ### Projetos públicos
 
 - [Esegnorelli/hora-do-pastel-faturamento](https://github.com/Esegnorelli/hora-do-pastel-faturamento) - Dashboard de faturamento da rede Hora do Pastel · React + Vite + Supabase + Vercel · TypeScript · [site](https://hora-do-pastel-faturamento.vercel.app)
-- [Esegnorelli/dotfiles](https://github.com/Esegnorelli/dotfiles) - Dotfiles: Omarchy Solarized Dark theme and Neovim config · Lua
-- [Esegnorelli/hora-do-pastel-painel](https://github.com/Esegnorelli/hora-do-pastel-painel) · JavaScript · [site](https://hora-do-pastel-painel.vercel.app)
+- [Esegnorelli/dotfiles](https://github.com/Esegnorelli/dotfiles) - Dotfiles: Omarchy Solarized Dark theme and Neovim config · Shell
+- [Esegnorelli/email-ia-site](https://github.com/Esegnorelli/email-ia-site) · HTML
 - [Esegnorelli/devlinks](https://github.com/Esegnorelli/devlinks) - Agregador de links como cartão de visitas online, com tema claro/escuro · HTML · [site](https://esegnorelli.github.io/devlinks/)
 - [Esegnorelli/omarchy-ilha](https://github.com/Esegnorelli/omarchy-ilha) - Floating island bar for Omarchy: a clock at rest, one status line on hover, one panel at a time. · QML
 
@@ -32,6 +32,9 @@ Nas horas vagas, mexo no meu desktop Linux com [Omarchy](https://omarchy.org): f
 
 #### Pull requests recentes
 
+- [Perfil: banner e selos](https://github.com/Esegnorelli/Esegnorelli/pull/1) em [Esegnorelli/Esegnorelli](https://github.com/Esegnorelli/Esegnorelli)
+- [Add a Solarized theme](https://github.com/omacom/omarchy/pull/21498) em [omacom/omarchy](https://github.com/omacom/omarchy)
+- [Add a Solarized theme](https://github.com/omacom/omarchy/pull/21488) em [omacom/omarchy](https://github.com/omacom/omarchy)
 - [Ilha 1.2.0: ícones embutidos e pílula sem passo de instalação](https://github.com/Esegnorelli/omarchy-ilha/pull/1) em [Esegnorelli/omarchy-ilha](https://github.com/Esegnorelli/omarchy-ilha)
 
 #### Estrelas recentes
