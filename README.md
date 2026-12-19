@@ -21,11 +21,11 @@ Nas horas vagas, mexo no meu desktop Linux com [Omarchy](https://omarchy.org): f
 
 ### Projetos públicos
 
+- [Esegnorelli/checklist-lvo](https://github.com/Esegnorelli/checklist-lvo) · JavaScript · [site](https://checklist-lvo.vercel.app)
 - [Esegnorelli/hora-do-pastel-faturamento](https://github.com/Esegnorelli/hora-do-pastel-faturamento) - Dashboard de faturamento da rede Hora do Pastel · React + Vite + Supabase + Vercel · TypeScript · [site](https://hora-do-pastel-faturamento.vercel.app)
 - [Esegnorelli/dotfiles](https://github.com/Esegnorelli/dotfiles) - Dotfiles: Omarchy Solarized Dark theme and Neovim config · Shell
 - [Esegnorelli/email-ia-site](https://github.com/Esegnorelli/email-ia-site) · HTML
 - [Esegnorelli/devlinks](https://github.com/Esegnorelli/devlinks) - Agregador de links como cartão de visitas online, com tema claro/escuro · HTML · [site](https://esegnorelli.github.io/devlinks/)
-- [Esegnorelli/omarchy-ilha](https://github.com/Esegnorelli/omarchy-ilha) - Floating island bar for Omarchy: a clock at rest, one status line on hover, one panel at a time. · QML
 
 <details>
 <summary>Mais atividade</summary>
