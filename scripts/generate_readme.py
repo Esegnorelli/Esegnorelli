@@ -154,7 +154,16 @@ def recent_stars(username: str, token: str) -> str:
 
 def main() -> int:
     username = os.getenv("GH_USERNAME") or os.getenv("GITHUB_REPOSITORY_OWNER") or "Esegnorelli"
-    token = os.getenv("GH_PAT") or os.getenv("GITHUB_TOKEN") or ""
+    pat = os.getenv("GH_PAT") or ""
+    fallback = os.getenv("GITHUB_TOKEN") or ""
+    token = pat or fallback
+    if pat and fallback and fallback != pat:
+        try:
+            fetch(f"/users/{quote(username)}", pat)
+        except FetchError as exc:
+            if "401" in str(exc):
+                print("Warning: GH_PAT failed with 401; using GITHUB_TOKEN.", file=sys.stderr)
+                token = fallback
     template = ROOT / "README.gtpl"
     output = ROOT / "README.md"
     if not template.exists():

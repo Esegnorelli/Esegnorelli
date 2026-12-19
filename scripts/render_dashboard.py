@@ -568,15 +568,27 @@ def painel(m: dict) -> str:
 
 def main() -> int:
     username = os.getenv("GH_USERNAME") or os.getenv("GITHUB_REPOSITORY_OWNER") or "Esegnorelli"
-    token = os.getenv("GH_PAT") or os.getenv("GITHUB_TOKEN") or ""
+    pat = os.getenv("GH_PAT") or ""
+    fallback = os.getenv("GITHUB_TOKEN") or ""
+    token = pat or fallback
     if not token:
         print("Error: set GH_PAT or GITHUB_TOKEN (GraphQL needs a token).", file=sys.stderr)
         return 1
     try:
         data = fetch(username, token)
     except FetchError as exc:
-        print(f"Error: {exc}", file=sys.stderr)
-        return 1
+        # An expired or revoked GH_PAT must not break the dashboard: retry with
+        # GITHUB_TOKEN, which only sees public data (the footnote says so).
+        if pat and fallback and fallback != pat and "401" in str(exc):
+            print("Warning: GH_PAT failed with 401; retrying with GITHUB_TOKEN.", file=sys.stderr)
+            try:
+                data = fetch(username, fallback)
+            except FetchError as exc2:
+                print(f"Error: {exc2}", file=sys.stderr)
+                return 1
+        else:
+            print(f"Error: {exc}", file=sys.stderr)
+            return 1
     content = painel(data)
     tmp = OUT.with_suffix(".tmp")
     tmp.write_text(content, encoding="utf-8")
