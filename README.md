@@ -32,6 +32,7 @@ Nas horas vagas, mexo no meu desktop Linux com [Omarchy](https://omarchy.org): f
 
 #### Pull requests recentes
 
+- [Use Solarized base01 for muted so comments are readable](https://github.com/bjarneo/omarchy-solarized-v2-theme/pull/1) em [bjarneo/omarchy-solarized-v2-theme](https://github.com/bjarneo/omarchy-solarized-v2-theme)
 - [Perfil: banner e selos](https://github.com/Esegnorelli/Esegnorelli/pull/1) em [Esegnorelli/Esegnorelli](https://github.com/Esegnorelli/Esegnorelli)
 - [Add a Solarized theme](https://github.com/omacom/omarchy/pull/21498) em [omacom/omarchy](https://github.com/omacom/omarchy)
 - [Add a Solarized theme](https://github.com/omacom/omarchy/pull/21488) em [omacom/omarchy](https://github.com/omacom/omarchy)
