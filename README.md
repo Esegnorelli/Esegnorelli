@@ -39,10 +39,10 @@ Nas horas vagas, mexo no meu desktop Linux com [Omarchy](https://omarchy.org): f
 
 #### Estrelas recentes
 
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [openclaw/openclaw](https://github.com/openclaw/openclaw) - The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 - [omerxx/catppuccin-tmux](https://github.com/omerxx/catppuccin-tmux) - 💽 Soothing pastel theme for Tmux!
 - [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
-- [luizomf/otaviomiranda.com.br](https://github.com/luizomf/otaviomiranda.com.br) - My personal site and blog. All code, posts, and history are open.
 
 </details>
